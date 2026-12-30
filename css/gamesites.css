@@ -4,13 +4,13 @@ body {
     color: #ffffff;
     text-align: center;
     background-color: #1C1C1C;
-    cursor: url('images/pointerblue1.png'), none;
+    cursor: url('../images/pointerblue1.png'), none;
     padding-top: 9.5%;
   }
 
   a:hover,
   button:hover {
-    cursor: url('images/handblue120.png'), pointer;
+    cursor: url('../images/handblue120.png'), pointer;
   }
 
   .navbar {
@@ -187,7 +187,7 @@ height: auto;
       right: -426px;
       border: none;
       background-color: transparent;
-      background-image: url('./images/gearcog.png');
+      background-image: url('../images/gearcog.png');
       background-size: cover;
       cursor: pointer;
     }

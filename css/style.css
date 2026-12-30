@@ -3,7 +3,7 @@ body {
     color: #ffffff;
     text-align: center;
     background-color: #1C1C1C;
-    cursor: url('/images/pointerblue1.png'), none;
+    cursor: url('../images/pointerblue1.png'), none;
     padding-top: 9.5%;
   }
 
@@ -13,7 +13,7 @@ body {
 
   a:hover,
   button:hover {
-    cursor: url('/images/handblue120.png'), pointer;
+    cursor: url('../images/handblue120.png'), pointer;
   }
 
   .navbar {
@@ -102,7 +102,7 @@ body {
     right: -425px;
     border: none;
     background-color: transparent;
-    background-image: url('./images/gearcog.png');
+    background-image: url('../images/gearcog.png');
     background-size: cover;
     cursor: pointer;
   }
@@ -201,7 +201,7 @@ content: "";
 display: block;
 width: 30px;
 height: 30px;
-background: url(images/leftarrow.png) no-repeat center center;
+background: url(../images/leftarrow.png) no-repeat center center;
 background-size: contain;
 }
 
@@ -212,12 +212,12 @@ position: absolute;
 top: 75%;
 transform: translateY(-50%);
 -webkit-transform: translateY(-50%);
-cursor: url('images/handblue120.png'), pointer;
+cursor: url('../images/handblue120.png'), pointer;
 }
 
 .arrow--left {
 left: 0px;
-background-image: url(images/leftarrow.png);
+background-image: url(../images/leftarrow.png);
 background-repeat: no-repeat;
 background-position: center center;
 background-size: contain;
@@ -225,7 +225,7 @@ background-size: contain;
 
 .arrow--right {
 right: 0px;
-background-image: url(images/rightarrow.png);
+background-image: url(../images/rightarrow.png);
 background-repeat: no-repeat;
 background-position: center center;
 background-size: contain;
@@ -236,7 +236,7 @@ content: "";
 display: block;
 width: 30px;
 height: 30px;
-background: url(images/rightarrow.png) no-repeat center center;
+background: url(../images/rightarrow.png) no-repeat center center;
 background-size: contain;
 }
 
@@ -247,7 +247,7 @@ position: absolute;
 top: 75%;
 transform: translateY(-50%);
 -webkit-transform: translateY(-50%);
-cursor: url('images/handblue120.png'), pointer;
+cursor: url('../images/handblue120.png'), pointer;
 right: 0px;
 }
 
